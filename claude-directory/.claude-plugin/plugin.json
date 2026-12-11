@@ -1,0 +1,29 @@
+{
+  "name": "piezas",
+  "displayName": "Piezas",
+  "version": "0.7.0",
+  "description": "Build, host and run business apps on Piezas: describe the app in plain language, confirm a short plan, and publish it with sign-in, records, documents and email built in.",
+  "author": {
+    "name": "Piezas.ai",
+    "url": "https://piezas.ai"
+  },
+  "homepage": "https://piezas.ai",
+  "license": "MIT",
+  "keywords": [
+    "piezas",
+    "business-apps",
+    "app-hosting",
+    "no-code"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://help.apps.piezas.ai",
+  "supportUrl": "https://help.apps.piezas.ai",
+  "privacyPolicyUrl": "https://piezas.ai/privacy",
+  "termsOfServiceUrl": "https://app.piezas.ai/terms",
+  "mcpServers": {
+    "piezas": {
+      "type": "http",
+      "url": "https://mcp.piezas.ai/claude"
+    }
+  }
+}
